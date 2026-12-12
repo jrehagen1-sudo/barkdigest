@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BarkDigest — Daily news on neighborhood barking-dog problems</title>
+<meta name="description" content="A daily roundup of US news about barking-dog complaints, noise ordinances and neighbor disputes, plus tools to document barking.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐕</text></svg>">
+<style>
+  :root{
+    --bg:#f6f4ef; --card:#fff; --ink:#1d2228; --muted:#5f6b76; --line:#e3ded3;
+    --accent:#c2410c; --accent-soft:#fff1e8; --navy:#1e3a5f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+  header{background:var(--navy);color:#fff;padding:22px 0 18px}
+  .brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .brand h1{margin:0;font-size:30px;letter-spacing:-.5px}
+  .brand h1 span{color:#fdba74}
+  .tagline{margin:4px 0 0;color:#cbd5e1;font-size:15px}
+  .updated{font-size:13px;color:#94a3b8;margin-top:6px}
+  .promo{margin:20px 0;background:var(--accent-soft);border:1px solid #fed7aa;border-radius:12px;padding:18px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+  .promo h2{margin:0 0 4px;font-size:19px}
+  .promo p{margin:0;color:#4b5563;font-size:15px}
+  .promo .txt{flex:1 1 320px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:8px;white-space:nowrap}
+  .btn:hover{background:#9a3412}
+  .tabs{display:none;gap:8px;margin:8px 0 12px}
+  .tabs button{flex:1;font:inherit;font-weight:600;padding:9px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer}
+  .tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:28px}
+  .col h2{font-size:14px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:6px 0 10px;border-bottom:2px solid var(--ink);padding-bottom:6px}
+  .story{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+  .story h3{margin:0 0 4px;font-size:17px;line-height:1.3}
+  .story h3 a{text-decoration:none}
+  .story h3 a:hover{text-decoration:underline}
+  .meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+  .story p{margin:0 0 8px;font-size:15px;color:#374151}
+  .srcs{font-size:12.5px;color:var(--muted)}
+  .srcs a{color:var(--navy)}
+  .badge{display:inline-block;font-size:11.5px;font-weight:700;background:#e0e7ef;color:var(--navy);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .empty{color:var(--muted);font-style:italic}
+  .tips{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:28px}
+  .tips h2{margin:0 0 6px;font-size:18px}
+  .tips ul{margin:0;padding-left:20px;color:#374151;font-size:15px}
+  footer{border-top:1px solid var(--line);padding:18px 0 30px;font-size:13px;color:var(--muted)}
+  @media (max-width:760px){
+    .cols{grid-template-columns:1fr}
+    .tabs{display:flex}
+    .col h2{display:none}
+    .col.hide{display:none}
+    .brand h1{font-size:26px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><h1>Bark<span>Digest</span></h1></div>
+    <p class="tagline">Daily news on neighborhood barking-dog problems across the US. You're not the only one.</p>
+    <div class="updated" id="updated"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="promo">
+    <div class="txt">
+      <h2>🐾 Dealing with a barking dog next door?</h2>
+      <p>BarkMeter listens for you, logs every barking episode with time and length, saves audio clips and builds a report you can share with animal control, your HOA or a court.</p>
+    </div>
+    <a class="btn" href="https://barkmeter.com" rel="noopener">Try BarkMeter</a>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button class="on" data-col="popular">Popular</button>
+    <button data-col="recent">Recent</button>
+  </div>
+
+  <section class="cols">
+    <div class="col" id="popular"><h2>Popular</h2><div class="list"></div></div>
+    <div class="col" id="recent"><h2>Recent</h2><div class="list"></div></div>
+  </section>
+
+  <section class="tips">
+    <h2>What the news keeps showing</h2>
+    <ul>
+      <li>Cities are writing exact time limits into barking rules, so knowing your local ordinance matters.</li>
+      <li>More places now accept residents' audio and video recordings as evidence.</li>
+      <li>Complaints without a dated log often go nowhere. Records of when and how long the barking happened carry weight.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Headlines link to the original publishers. Summaries are written by BarkDigest. "Popular" ranks stories by how many outlets covered them.
+    &nbsp;·&nbsp; <a href="https://barkmeter.com">BarkMeter</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var WINDOW_DAYS = 30, POP_MAX = 8, RECENT_MAX = 12;
+  function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
+  function fmt(d){var p=d.split("-");return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});}
+  function card(s,showCount){
+    var n=(s.sources||[]).length;
+    var srcs=(s.sources||[]).map(function(x){return '<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>';}).join(" · ");
+    return '<article class="story"><h3><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>'+
+      (showCount&&n>1?'<span class="badge">'+n+' outlets</span>':'')+'</h3>'+
+      '<div class="meta">'+esc(s.location)+' · '+fmt(s.date)+'</div>'+
+      '<p>'+esc(s.summary)+'</p><div class="srcs">'+srcs+'</div></article>';
+  }
+  function fill(id,list,showCount){
+    var el=document.querySelector("#"+id+" .list");
+    el.innerHTML=list.length?list.map(function(s){return card(s,showCount);}).join(""):'<p class="empty">No stories yet.</p>';
+  }
+  fetch("news.json",{cache:"no-cache"}).then(function(r){return r.json();}).then(function(data){
+    document.getElementById("updated").textContent="Updated "+fmt(data.updated);
+    var cutoff=new Date(); cutoff.setDate(cutoff.getDate()-WINDOW_DAYS);
+    var stories=(data.stories||[]).filter(function(s){var p=s.date.split("-");return new Date(+p[0],+p[1]-1,+p[2])>=cutoff;});
+    var recent=stories.slice().sort(function(a,b){return b.date.localeCompare(a.date);});
+    var popular=stories.slice().sort(function(a,b){
+      var d=(b.sources||[]).length-(a.sources||[]).length; return d||b.date.localeCompare(a.date);
+    });
+    fill("popular",popular.slice(0,POP_MAX),true);
+    fill("recent",recent.slice(0,RECENT_MAX),false);
+  }).catch(function(){
+    fill("popular",[],false); fill("recent",[],false);
+  });
+  var btns=document.querySelectorAll(".tabs button");
+  function show(col){
+    btns.forEach(function(b){b.classList.toggle("on",b.dataset.col===col);});
+    document.getElementById("popular").classList.toggle("hide",col!=="popular");
+    document.getElementById("recent").classList.toggle("hide",col!=="recent");
+  }
+  btns.forEach(function(b){b.addEventListener("click",function(){show(b.dataset.col);});});
+  show("popular");
+})();
+</script>
+</body>
+</html>
