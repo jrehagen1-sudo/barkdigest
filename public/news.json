@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "stories": [
     {
       "id": "st-charles-il-barking-ordinance",
@@ -9,12 +9,27 @@
       "date": "2026-12-03",
       "url": "https://patch.com/illinois/stcharles-il/barking-dogs-could-cost-owners-750-under-new-st-charles-rules",
       "sources": [
-        {"name": "Patch", "url": "https://patch.com/illinois/stcharles-il/barking-dogs-could-cost-owners-750-under-new-st-charles-rules"},
-        {"name": "Daily Herald", "url": "https://www.dailyherald.com/2026/12/04/st-charles-dog-barking-nuisance-ordinance-change/"},
-        {"name": "Kane County Chronicle", "url": "https://www.shawlocal.com/kane-county-chronicle/2026/12/02/barking-news-owners-could-be-fined-for-excessive-dog-barking-st-charles-updates-noise-disturbance-rules/"},
-        {"name": "Parade", "url": "https://parade.com/news/illinois-st-charles-dog-barking-noise-complaint-50-fine"}
+        {
+          "name": "Patch",
+          "url": "https://patch.com/illinois/stcharles-il/barking-dogs-could-cost-owners-750-under-new-st-charles-rules"
+        },
+        {
+          "name": "Daily Herald",
+          "url": "https://www.dailyherald.com/2026/12/04/st-charles-dog-barking-nuisance-ordinance-change/"
+        },
+        {
+          "name": "Kane County Chronicle",
+          "url": "https://www.shawlocal.com/kane-county-chronicle/2026/12/02/barking-news-owners-could-be-fined-for-excessive-dog-barking-st-charles-updates-noise-disturbance-rules/"
+        },
+        {
+          "name": "Parade",
+          "url": "https://parade.com/news/illinois-st-charles-dog-barking-noise-complaint-50-fine"
+        }
       ],
-      "tags": ["ordinance", "recordings as evidence"]
+      "tags": [
+        "ordinance",
+        "recordings as evidence"
+      ]
     },
     {
       "id": "bark-collar-fine-apartment",
@@ -24,10 +39,19 @@
       "date": "2026-12-11",
       "url": "https://dailydot.com/woman-says-she-was-fined-after-her-neighbor-complained-about-her-dog-barking-even-though-her-bark-collar-showed-it-didnt",
       "sources": [
-        {"name": "Daily Dot", "url": "https://dailydot.com/woman-says-she-was-fined-after-her-neighbor-complained-about-her-dog-barking-even-though-her-bark-collar-showed-it-didnt"},
-        {"name": "Yahoo", "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/woman-says-she-fined-her-151100598.html"}
+        {
+          "name": "Daily Dot",
+          "url": "https://dailydot.com/woman-says-she-was-fined-after-her-neighbor-complained-about-her-dog-barking-even-though-her-bark-collar-showed-it-didnt"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/woman-says-she-fined-her-151100598.html"
+        }
       ],
-      "tags": ["apartments", "evidence"]
+      "tags": [
+        "apartments",
+        "evidence"
+      ]
     },
     {
       "id": "barrington-ri-police-barking-calls",
@@ -37,9 +61,15 @@
       "date": "2026-12-09",
       "url": "https://eastbayri.com/stories/in-or-out-barking-dogs-in-barrington-lead-to-police-visits,144563",
       "sources": [
-        {"name": "EastBayRI", "url": "https://eastbayri.com/stories/in-or-out-barking-dogs-in-barrington-lead-to-police-visits,144563"}
+        {
+          "name": "EastBayRI",
+          "url": "https://eastbayri.com/stories/in-or-out-barking-dogs-in-barrington-lead-to-police-visits,144563"
+        }
       ],
-      "tags": ["police", "animal control"]
+      "tags": [
+        "police",
+        "animal control"
+      ]
     },
     {
       "id": "west-hollywood-plummer-dog-park",
@@ -49,23 +79,48 @@
       "date": "2026-12-08",
       "url": "https://wehoonline.com/plummer-park-dog-park-noise-parking-complaints/",
       "sources": [
-        {"name": "WEHOonline", "url": "https://wehoonline.com/plummer-park-dog-park-noise-parking-complaints/"},
-        {"name": "NewsBreak", "url": "https://www.newsbreak.com/news/5056305030036-barking-dogs-and-blocked-driveways-frustrate-plummer-park-neighbors"}
+        {
+          "name": "WEHOonline",
+          "url": "https://wehoonline.com/plummer-park-dog-park-noise-parking-complaints/"
+        },
+        {
+          "name": "NewsBreak",
+          "url": "https://www.newsbreak.com/news/5056305030036-barking-dogs-and-blocked-driveways-frustrate-plummer-park-neighbors"
+        }
       ],
-      "tags": ["city council", "dog park"]
+      "tags": [
+        "city council",
+        "dog park"
+      ]
     },
     {
       "id": "mission-tx-ordinance-paused",
       "title": "Mission, Texas pauses barking enforcement after backlash over 3-minute rule",
-      "summary": "A new ordinance limiting nighttime barking drew criticism online, so the city paused enforcement while a committee reviews it ahead of the Dec. 15 council meeting.",
+      "summary": "A new ordinance limiting nighttime barking drew criticism online, so the city paused enforcement and formed a citizen committee, which has since recommended aiming the rule at unprovoked barking rather than any barking.",
       "location": "Mission, TX",
       "date": "2026-11-27",
       "url": "https://www.kurv.com/mission-pauses-dog-barking-complaints-to-review-new-ordinance/",
       "sources": [
-        {"name": "KURV", "url": "https://www.kurv.com/mission-pauses-dog-barking-complaints-to-review-new-ordinance/"},
-        {"name": "Progress Times", "url": "https://www.progresstimes.net/2026/11/23/dog-barking-ordinance-leads-to-confusion-in-mission-community/"}
+        {
+          "name": "KURV",
+          "url": "https://www.kurv.com/mission-pauses-dog-barking-complaints-to-review-new-ordinance/"
+        },
+        {
+          "name": "Progress Times",
+          "url": "https://www.progresstimes.net/2026/11/23/dog-barking-ordinance-leads-to-confusion-in-mission-community/"
+        },
+        {
+          "name": "KURV (committee recommendations)",
+          "url": "https://www.kurv.com/committee-makes-recommendations-about-mission-animal-ordinance/"
+        },
+        {
+          "name": "ValleyCentral",
+          "url": "https://www.valleycentral.com/news/local-news/committee-makes-recommendations-to-mission-animal-ordinance/"
+        }
       ],
-      "tags": ["ordinance"]
+      "tags": [
+        "ordinance"
+      ]
     },
     {
       "id": "belleville-il-shelter-barking",
@@ -75,9 +130,19 @@
       "date": "2026-11-13",
       "url": "https://www.yahoo.com/news/articles/barking-dogs-cause-feud-between-110000663.html",
       "sources": [
-        {"name": "Belleville News-Democrat (via Yahoo)", "url": "https://www.yahoo.com/news/articles/barking-dogs-cause-feud-between-110000663.html"}
+        {
+          "name": "Belleville News-Democrat (via Yahoo)",
+          "url": "https://www.yahoo.com/news/articles/barking-dogs-cause-feud-between-110000663.html"
+        },
+        {
+          "name": "KMOV First Alert 4",
+          "url": "https://www.firstalert4.com/2026/11/21/its-nonstop-new-belleville-animal-shelter-sparks-neighborhood-debate-over-barking-dogs/"
+        }
       ],
-      "tags": ["city council", "kennels"]
+      "tags": [
+        "city council",
+        "kennels"
+      ]
     }
   ]
 }
